@@ -1,0 +1,153 @@
+[submodule "coding/json"]
+	path = coding/json
+	url = https://github.com/rstefani87info/ares-coding-json.git
+[submodule "coding/sql"]
+	path = coding/sql
+	url = https://github.com/rstefani87info/ares-coding-sql.git
+[submodule "coding/xml"]
+	path = coding/xml
+	url = https://github.com/rstefani87info/ares-coding-xml.git
+[submodule "core"]
+	path = core
+	url = https://github.com/rstefani87info/ares-core.git
+[submodule "data/arrays"]
+	path = data/arrays
+	url = https://github.com/rstefani87info/ares-data-arrays.git
+[submodule "data/crypto"]
+	path = data/crypto
+	url = https://github.com/rstefani87info/ares-data-crypto.git
+[submodule "data/data"]
+	path = data/data
+	url = https://github.com/rstefani87info/ares-data-data.git
+[submodule "data/datasourceCli"]
+	path = data/datasourceCli
+	url = https://github.com/rstefani87info/ares-datasource-cli.git
+[submodule "data/dates-and-time"]
+	path = data/dates-and-time
+	url = https://github.com/rstefani87info/ares-data-dates-and-time.git
+[submodule "data/documents/doc"]
+	path = data/documents/doc
+	url = https://github.com/rstefani87info/ares-data-documents-doc.git
+[submodule "data/documents/md"]
+	path = data/documents/md
+	url = https://github.com/rstefani87info/ares-data-documents-md.git
+[submodule "data/documents/pdf"]
+	path = data/documents/pdf
+	url = https://github.com/rstefani87info/ares-data-documents-pdf.git
+[submodule "data/geography"]
+	path = data/geography
+	url = https://github.com/rstefani87info/ares-data-geography.git
+[submodule "data/geometry"]
+	path = data/geometry
+	url = https://github.com/rstefani87info/ares-data-geometry.git
+[submodule "data/localization/en"]
+	path = data/localization/en
+	url = https://github.com/rstefani87info/ares-data-localization-en.git
+[submodule "data/localization/it"]
+	path = data/localization/it
+	url = https://github.com/rstefani87info/ares-data-localization-it.git
+[submodule "data/localization/locales"]
+	path = data/localization/locales
+	url = https://github.com/rstefani87info/ares-data-localization-locales.git
+[submodule "data/numbers"]
+	path = data/numbers
+	url = https://github.com/rstefani87info/ares-data-numbers.git
+[submodule "data/objects"]
+	path = data/objects
+	url = https://github.com/rstefani87info/ares-data-objects.git
+[submodule "data/ocr"]
+	path = data/ocr
+	url = https://github.com/rstefani87info/ares-data-ocr.git
+[submodule "data/rest-connection"]
+	path = data/rest-connection
+	url = https://github.com/rstefani87info/ares-data-rest-connection.git
+[submodule "data/security"]
+	path = data/security
+	url = https://github.com/rstefani87info/ares-data-security.git
+[submodule "data/structures"]
+	path = data/structures
+	url = https://github.com/rstefani87info/ares-data-structures.git
+[submodule "data/text"]
+	path = data/text
+	url = https://github.com/rstefani87info/ares-data-text.git
+[submodule "data/url"]
+	path = data/url
+	url = https://github.com/rstefani87info/ares-data-url.git
+[submodule "data/versioning"]
+	path = data/versioning
+	url = https://github.com/rstefani87info/ares-data-versioning.git
+[submodule "data/xhr"]
+	path = data/xhr
+	url = https://github.com/rstefani87info/ares-data-xhr.git
+[submodule "fe/client"]
+	path = fe/client
+	url = https://github.com/rstefani87info/ares-fe-client.git
+[submodule "fe/react18"]
+	path = fe/react18
+	url = https://github.com/rstefani87info/ares-react.git
+[submodule "flow"]
+	path = flow
+	url = https://github.com/rstefani87info/ares-flow.git
+[submodule "mobile/fe/react18_72"]
+	path = mobile/fe/react18_72
+	url = https://github.com/rstefani87info/ares-mobile-react-native.git
+[submodule "models/dbModelling"]
+	path = models/dbModelling
+	url = https://github.com/rstefani87info/ares-models-dbmodelling.git
+[submodule "models/historicization"]
+	path = models/historicization
+	url = https://github.com/rstefani87info/ares-models-historicization.git
+[submodule "models/profilation"]
+	path = models/profilation
+	url = https://github.com/rstefani87info/ares-models-profilation.git
+[submodule "payments/adyen"]
+	path = payments/adyen
+	url = https://github.com/rstefani87info/ares-payment-adyen.git
+[submodule "payments/binance"]
+	path = payments/binance
+	url = https://github.com/rstefani87info/ares-payment-binance.git
+[submodule "payments/bitpay"]
+	path = payments/bitpay
+	url = https://github.com/rstefani87info/ares-payment-bitpay.git
+[submodule "payments/braintree"]
+	path = payments/braintree
+	url = https://github.com/rstefani87info/ares-payment-braintree.git
+[submodule "payments/coinbase"]
+	path = payments/coinbase
+	url = https://github.com/rstefani87info/ares-payment-coinbase.git
+[submodule "payments/datasource"]
+	path = payments/datasource
+	url = https://github.com/rstefani87info/ares-payment-datasource.git
+[submodule "payments/klarna"]
+	path = payments/klarna
+	url = https://github.com/rstefani87info/ares-payment-klarna.git
+[submodule "payments/nexi"]
+	path = payments/nexi
+	url = https://github.com/rstefani87info/ares-payment-nexi.git
+[submodule "payments/paypal"]
+	path = payments/paypal
+	url = https://github.com/rstefani87info/ares-payment-paypal.git
+[submodule "payments/satispay"]
+	path = payments/satispay
+	url = https://github.com/rstefani87info/ares-payment-satispay.git
+[submodule "payments/stripe"]
+	path = payments/stripe
+	url = https://github.com/rstefani87info/ares-payment-stripe.git
+[submodule "utilities/logging"]
+	path = utilities/logging
+	url = https://github.com/rstefani87info/ares-utilities-logging.git
+[submodule "utilities/system-tracker-react-native"]
+	path = utilities/system-tracker-react-native
+	url = https://github.com/rstefani87info/ares-system-tracker-react-native.git
+[submodule "utilities/system-tracker-sqlite"]
+	path = utilities/system-tracker-sqlite
+	url = https://github.com/rstefani87info/ares-system-tracker-sqlite.git
+[submodule "web/fe/react18"]
+	path = web/fe/react18
+	url = https://github.com/rstefani87info/ares-web-http-react.git
+[submodule "web/http/server"]
+	path = web/http/server
+	url = https://github.com/rstefani87info/ares-web-http-server.git
+[submodule "web/webSocket/server"]
+	path = web/webSocket/server
+	url = https://github.com/rstefani87info/ares-web-websocket-server.git
