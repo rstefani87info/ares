@@ -243,7 +243,16 @@ When a detail is not specified:
 
 Do not treat an AI-generated assumption as an established aReS specification.
 
-## 11. PRIORITY
+## 11. ESLINT AND CODE COMPLEXITY
+
+All produced code must strictly comply with the workspace ESLint rules.
+
+When resolving `complexity` rule violations within methods, use one or more of the following strategies:
+- **Extract Helper Functions**: Break down the code into smaller, focused helper functions. Evaluate whether these helpers could be generally useful and consider exporting them.
+- **Use `ifElseCase`**: For complex or deeply nested `if/else` statements, utilize the `ifElseCase` function from `@ares/flow` (located in `flow/src/index.js`).
+- **Leverage aReS Helpers**: Utilize existing helpers provided by the aReS ecosystem. However, ensure that doing so does not introduce cyclic imports or create tight coupling between modules that should remain independent.
+
+## 12. PRIORITY
 
 The project owner’s explicit instructions for the current task take priority over general guidance in this document.
 

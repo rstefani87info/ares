@@ -1,4 +1,4 @@
-@echo off
+﻿﻿@echo off
 setlocal enabledelayedexpansion
 
 if "%~1"=="" (
@@ -8,7 +8,7 @@ if "%~1"=="" (
 
 set REPO_NAME=%~1
 
-set GITHUB_TOKEN=YOUR_TOKEN_HERE
+set GITHUB_TOKEN=YOUR_GITHUB_TOKEN_HERE
 
 if "%GITHUB_TOKEN%"=="" (
     echo Missing GITHUB_TOKEN environment variable.
